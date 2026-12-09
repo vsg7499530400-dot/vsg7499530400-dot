@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Technical Skills Architecture Diagram - Vikrant Sushilkumar Gawai">
+  <defs>
+    <linearGradient id="sdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="sdLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="420" rx="14" fill="url(#sdBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="3" rx="2" fill="url(#sdLine)"/>
+
+  <!-- Title -->
+  <text x="480" y="36" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">
+    TECHNICAL SKILLS ARCHITECTURE
+  </text>
+  <text x="480" y="55" text-anchor="middle" fill="#94a3b8" font-family="'Consolas', monospace" font-size="11.5">
+    Vikrant Sushilkumar Gawai · BCA Final Year
+  </text>
+
+  <!-- Central Spine & Connector Lines -->
+  <rect x="355" y="72" width="250" height="36" rx="8" fill="#111b33" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="480" y="95" text-anchor="middle" fill="#e2e8f0" font-family="'Consolas', monospace" font-size="12.5" font-weight="700">
+    CORE ENGINEERING DOMAINS
+  </text>
+
+  <!-- Connectors from Root to 5 Pillars -->
+  <path d="M480 108 V128 M104 128 H856 M104 128 V148 M292 128 V148 M480 128 V148 M668 128 V148 M856 128 V148" fill="none" stroke="#475569" stroke-width="1.6"/>
+
+  <!-- Column 1: Programming Languages -->
+  <g transform="translate(22, 148)">
+    <rect width="164" height="244" rx="10" fill="#0b1120" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect width="164" height="36" rx="10" fill="#0c2340"/>
+    <text x="82" y="23" text-anchor="middle" fill="#7dd3fc" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Programming Languages</text>
+    <g font-family="'Consolas', monospace" font-size="12" fill="#e2e8f0">
+      <rect x="16" y="50" width="132" height="26" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="67" text-anchor="middle">Python</text>
+      <rect x="16" y="84" width="132" height="26" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="101" text-anchor="middle">C / C++</text>
+      <rect x="16" y="118" width="132" height="26" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="135" text-anchor="middle">Java (Core &amp; Adv)</text>
+      <rect x="16" y="152" width="132" height="26" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="169" text-anchor="middle">Go</text>
+      <rect x="16" y="186" width="132" height="26" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="203" text-anchor="middle">R / Scala / JS</text>
+    </g>
+  </g>
+
+  <!-- Column 2: Development -->
+  <g transform="translate(210, 148)">
+    <rect width="164" height="244" rx="10" fill="#0b1120" stroke="#818cf8" stroke-width="1.5"/>
+    <rect width="164" height="36" rx="10" fill="#1b1c45"/>
+    <text x="82" y="23" text-anchor="middle" fill="#c7d2fe" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700">Development</text>
+    <g font-family="'Consolas', monospace" font-size="11.5" fill="#e2e8f0">
+      <rect x="14" y="62" width="136" height="38" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="85" text-anchor="middle">Web Development</text>
+      <rect x="14" y="114" width="136" height="38" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="137" text-anchor="middle">Backend Development</text>
+      <rect x="14" y="166" width="136" height="38" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="189" text-anchor="middle">Mobile App Dev</text>
+    </g>
+  </g>
+
+  <!-- Column 3: Technologies -->
+  <g transform="translate(398, 148)">
+    <rect width="164" height="244" rx="10" fill="#0b1120" stroke="#a855f7" stroke-width="1.5"/>
+    <rect width="164" height="36" rx="10" fill="#2b124c"/>
+    <text x="82" y="23" text-anchor="middle" fill="#e9d5ff" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700">Technologies</text>
+    <g font-family="'Consolas', monospace" font-size="11.5" fill="#e2e8f0">
+      <rect x="14" y="62" width="136" height="38" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="85" text-anchor="middle">Node.js</text>
+      <rect x="14" y="114" width="136" height="38" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="137" text-anchor="middle">Flutter / Dart</text>
+      <rect x="14" y="166" width="136" height="38" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="189" text-anchor="middle">HTML / CSS / JS</text>
+    </g>
+  </g>
+
+  <!-- Column 4: Databases -->
+  <g transform="translate(586, 148)">
+    <rect width="164" height="244" rx="10" fill="#0b1120" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect width="164" height="36" rx="10" fill="#0c2340"/>
+    <text x="82" y="23" text-anchor="middle" fill="#7dd3fc" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700">Databases</text>
+    <g font-family="'Consolas', monospace" font-size="12" fill="#e2e8f0">
+      <rect x="16" y="78" width="132" height="44" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="104" text-anchor="middle">PostgreSQL</text>
+      <rect x="16" y="142" width="132" height="44" rx="6" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="168" text-anchor="middle">Firebase</text>
+    </g>
+  </g>
+
+  <!-- Column 5: Computer Science -->
+  <g transform="translate(774, 148)">
+    <rect width="164" height="244" rx="10" fill="#0b1120" stroke="#818cf8" stroke-width="1.5"/>
+    <rect width="164" height="36" rx="10" fill="#1b1c45"/>
+    <text x="82" y="23" text-anchor="middle" fill="#c7d2fe" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700">Computer Science</text>
+    <g font-family="'Consolas', monospace" font-size="11.5" fill="#e2e8f0">
+      <rect x="14" y="88" width="136" height="84" rx="8" fill="#111827" stroke="#1e293b"/>
+      <text x="82" y="124" text-anchor="middle">Data Structures</text>
+      <text x="82" y="144" text-anchor="middle">&amp; Algorithms</text>
+    </g>
+  </g>
+</svg>
